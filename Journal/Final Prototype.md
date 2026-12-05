@@ -10,7 +10,7 @@ Could be some sort of puzzle game, all the pieces can only be acquired through m
 - **Read a bunch of letters, try to figure out something**
 	- **Whole game could be like hands holding a pile of memorabilia (photos, letters, etc) and you go to the next and then the next and so on. You have to figure something out from them**
 
-**Chosen idea: Loop through a stack of memorabilia** 
+**Chosen idea: Loop through a stack of memorabilia**
 UI based, you are at a desk/library/living room space, looking through a stack of memorabilia (books, images, letters etc)
 Main gameplay, click/drag a button to look through the stack
 You're trying to uncover something. What? 
@@ -29,3 +29,10 @@ You are painting a scene from your childhood, showing you and your two brothers 
 Although this experience may not be very gameplay heavy, I hope to make the story and visuals engaging enough to keep the player entertained. The clues should be intuitive enough so that the player doesn't just mindlessly click every item, but also not too simple as to make it boring. I should also think more about what I want the player to feel. Is it nostalgia? Relatability? Sadness? Or should the experience be closer to that of a cozy game? I'm leaning closer to a low stakes puzzle game, where there is no way to get it wrong but it may just take a while.
 
 Next, I'll work on figuring out the remaining clues. Once they are all implemented (in each phase), I can get started on visuals. The whole game is UI-based, so doesn't require much code. The last step will be adding sounds. These should be minimal, like a page turning or a brush stroke.
+
+**Journal Entry 2**
+I've implemented most of the game mechanics, including the stack looping, clue finding/resolving, 3-phase painting and scene management. On the side, I've been trying to work through each clue, what they could be and how they might be solved. Phase 1 is done, phase 2 is missing 2 clues, and phase 3 is missing 1.
+
+I realize now that it's not really possible to implement the gameplay before adding in the art assets for the stack, since most of the mechanics revolve around the visuals, so I've been working on both at once. Still trying to keep a balance of pictures that hold enough detail but aren't too time-consuming to make (since this is just a prototype). Solution for now is to have some assets be the final design and others much simplified versions/ images found online.
+
+After I've finished thinking of and implementing each clue, I really need to playtest it. As a puzzle game, it's very difficult for me to gauge the intuitiveness and difficulty of each clue. I'll get some friends to play it so I can see where they struggled/lagged, where it was too easy and if/where they might have given up. For clues that are too hard to find, I can try making it a little simpler/more intuitive, or I could think about adding some sort of help mechanic when players are taking too long. For example, after some time, clickable spots are outlined or new thought bubbles appear with guidance. To finish, I'll also need to add a start/context and end screen as well as minimal audio.
